@@ -300,11 +300,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/vinicius/GameDev/Monogame/projects/Pong/Pong.csproj",
+      "projectUniqueName": "/home/vinicius/Code/Monogame/Pong/Pong.csproj",
       "projectName": "Pong",
-      "projectPath": "/home/vinicius/GameDev/Monogame/projects/Pong/Pong.csproj",
+      "projectPath": "/home/vinicius/Code/Monogame/Pong/Pong.csproj",
       "packagesPath": "/home/vinicius/.nuget/packages/",
-      "outputPath": "/home/vinicius/GameDev/Monogame/projects/Pong/obj/",
+      "outputPath": "/home/vinicius/Code/Monogame/Pong/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/vinicius/.nuget/NuGet/NuGet.Config"
